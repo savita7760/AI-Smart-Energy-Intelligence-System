@@ -1,17 +1,18 @@
-# mobile_app
+# AI Smart Energy Intelligence System
 
-A new Flutter project.
+A cross-platform Flutter application designed to help homes, shops, and institutions track power usage, estimate electricity costs, and lower energy waste through AI insights.
 
-## Getting Started
+## Features
+- **Consumption Tracking:** Monitor daily and monthly electricity usage.
+- **Cost Estimation:** Calculate expected utility bills based on usage trends.
+- **Usage Charts:** Visualize peak hours and appliance consumption patterns.
+- **Smart Recommendations:** Get actionable tips to reduce power bills.
 
-This project is a starting point for a Flutter application.
+## Setup & Installation
+Make sure you have the [Flutter SDK](https://flutter.dev) installed, then run:
 
-A few resources to get you started if this is your first Flutter project:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com
+   cd AI-Smart-Energy-Intelligence-System
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
